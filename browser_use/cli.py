@@ -2162,6 +2162,8 @@ def install():
 	import platform
 	import subprocess
 
+import utils.transport
+import utils.session
 	print('📦 Installing Chromium browser + system dependencies...')
 	print('⏳ This may take a few minutes...\n')
 
